@@ -38,42 +38,6 @@ activities = {
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
-    },
-    "Basketball Team": {
-        "description": "Practice basketball skills and compete in team games",
-        "schedule": "Mondays and Wednesdays, 4:00 PM - 5:30 PM",
-        "max_participants": 15,
-        "participants": []
-    },
-    "Swimming Club": {
-        "description": "Improve swimming technique and participate in meets",
-        "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:00 PM",
-        "max_participants": 18,
-        "participants": []
-    },
-    "Art Studio": {
-        "description": "Explore drawing, painting, and mixed-media projects",
-        "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
-        "max_participants": 16,
-        "participants": []
-    },
-    "Drama Club": {
-        "description": "Develop acting skills and prepare for school performances",
-        "schedule": "Thursdays, 3:30 PM - 5:30 PM",
-        "max_participants": 20,
-        "participants": []
-    },
-    "Debate Team": {
-        "description": "Practice public speaking and compete in structured debates",
-        "schedule": "Mondays, 3:30 PM - 5:00 PM",
-        "max_participants": 14,
-        "participants": []
-    },
-    "Science Olympiad": {
-        "description": "Collaborate on science challenges and prepare for competitions",
-        "schedule": "Tuesdays and Fridays, 3:30 PM - 5:00 PM",
-        "max_participants": 16,
-        "participants": []
     }
 }
 
