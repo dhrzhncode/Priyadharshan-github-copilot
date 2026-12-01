@@ -39,40 +39,40 @@ activities = {
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
     },
-    "Soccer Team": {
-        "description": "Practice soccer skills and compete against other schools",
-        "schedule": "Mondays and Wednesdays, 4:00 PM - 5:30 PM",
+    "Basketball Team": {
+        "description": "Practice basketball skills and compete in team games",
+        "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 15,
+        "participants": []
+    },
+    "Soccer Club": {
+        "description": "Build soccer skills and play friendly matches",
+        "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
         "max_participants": 22,
         "participants": []
     },
-    "Basketball Club": {
-        "description": "Improve basketball fundamentals and play friendly matches",
-        "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:30 PM",
-        "max_participants": 20,
-        "participants": []
-    },
     "Art Club": {
-        "description": "Explore drawing, painting, and mixed-media projects",
-        "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
+        "description": "Explore drawing, painting, and other visual art projects",
+        "schedule": "Mondays, 3:30 PM - 5:00 PM",
         "max_participants": 18,
         "participants": []
     },
     "Drama Club": {
-        "description": "Develop acting skills and prepare stage performances",
-        "schedule": "Fridays, 3:30 PM - 5:30 PM",
-        "max_participants": 24,
+        "description": "Develop acting skills and create stage performances",
+        "schedule": "Fridays, 3:30 PM - 5:00 PM",
+        "max_participants": 20,
         "participants": []
     },
-    "Debate Team": {
-        "description": "Practice public speaking and structured argumentation",
-        "schedule": "Tuesdays, 3:30 PM - 5:00 PM",
+    "Debate Club": {
+        "description": "Practice public speaking and construct persuasive arguments",
+        "schedule": "Tuesdays, 3:30 PM - 4:30 PM",
         "max_participants": 16,
         "participants": []
     },
     "Science Club": {
-        "description": "Conduct experiments and explore topics across the sciences",
-        "schedule": "Thursdays, 3:30 PM - 5:00 PM",
-        "max_participants": 20,
+        "description": "Explore scientific ideas through experiments and projects",
+        "schedule": "Thursdays, 3:30 PM - 4:30 PM",
+        "max_participants": 16,
         "participants": []
     }
 }
